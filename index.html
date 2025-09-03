@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIYAN FOODS AND SPICES LLP | Global Excellence in Every Grain</title>
+    <meta name="description" content="RIYAN FOODS AND SPICES LLP is a global B2B exporter of premium grains, processed foods, dehydrated products, and spices. We are committed to quality, reliability, and ethical sourcing.">
+    <meta name="keywords" content="food exporter, spice exporter, rice exporter, grains, dehydrated onion, B2B food supplier, global trade">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons: Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F7F5F2; /* Ivory/Off-White */
+            color: #333D4F; /* Matte Charcoal */
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Custom animation classes */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+        .fade-in-up {
+            animation: fadeInUp 1s ease-in-out forwards;
+        }
+        .scroll-target {
+            opacity: 0;
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            transform: translateY(30px);
+        }
+        .scroll-target.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-link-active {
+            color: #D4AF37; /* Gold */
+            position: relative;
+        }
+        .nav-link-active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #D4AF37;
+        }
+
+        /* Hero Section Styling */
+        .hero-bg {
+            height: 95vh; /* A bit less than full screen for a better feel */
+            background-color: #0A192F; /* Deep Navy */
+        }
+
+        .page-section {
+            display: none;
+        }
+        .page-section.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F7F5F2]">
+
+    <!-- Header -->
+    <header id="header" class="bg-[#0A192F]/90 text-white backdrop-blur-sm sticky top-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="nav-link text-2xl font-bold tracking-wider" data-page="home">RIYAN<span class="text-[#D4AF37]">.</span></a>
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="#home" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="home">Home</a>
+                <a href="#about" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="about">About Us</a>
+                <a href="#products" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="products">Products</a>
+                <a href="#quality" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="quality">Quality</a>
+                <a href="#process" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="process">Export Process</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#contact" data-page="contact" class="nav-link hidden lg:inline-block bg-[#D4AF37] text-[#0A192F] px-5 py-2 rounded-md font-semibold hover:bg-opacity-90 transition-transform duration-300 hover:scale-105">Contact Us</a>
+                <button id="mobile-menu-button" class="lg:hidden text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 flex flex-col space-y-4">
+            <a href="#home" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="home">Home</a>
+            <a href="#about" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="about">About Us</a>
+            <a href="#products" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="products">Products</a>
+            <a href="#quality" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="quality">Quality</a>
+            <a href="#process" class="nav-link hover:text-[#D4AF37] transition duration-300" data-page="process">Export Process</a>
+            <a href="#contact" class="nav-link bg-[#D4AF37] text-center text-[#0A192F] px-5 py-2 rounded-md font-semibold hover:bg-opacity-90 transition-transform duration-300 hover:scale-105" data-page="contact">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page-section active">
+            <!-- Hero Section -->
+            <div class="hero-bg text-white">
+                <div class="container mx-auto px-6 h-full flex flex-col justify-center items-center text-center">
+                    <div>
+                        <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-tight mb-6 fade-in-up">Global Excellence in Every <span class="text-[#D4AF37]">Grain.</span></h1>
+                        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-8 fade-in-up" style="animation-delay: 0.2s;"></div>
+                        <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-300 mb-10 fade-in-up" style="animation-delay: 0.4s;">RIYAN FOODS AND SPICES LLP is a premier global exporter, delivering the finest quality grains, processed foods, and spices to businesses worldwide with unparalleled trust and professionalism.</p>
+                    </div>
+                    <a href="#products" data-page="products" class="nav-link bg-[#D4AF37] text-[#0A192F] px-8 py-3 rounded-md font-semibold text-lg hover:bg-opacity-90 transition-transform duration-300 hover:scale-105 fade-in-up" style="animation-delay: 0.6s;">Explore Our Products</a>
+                </div>
+            </div>
+
+            <!-- Divisions Showcase -->
+            <div class="py-20 md:py-32 bg-[#F7F5F2]">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl md:text-5xl font-bold text-[#0A192F] mb-4 scroll-target">Our Expertise</h2>
+                        <p class="text-lg text-[#333D4F] max-w-2xl mx-auto scroll-target">We specialize in sourcing and exporting a diverse range of premium food products across four key divisions.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Division Card 1 -->
+                        <div class="group relative overflow-hidden rounded-lg shadow-xl scroll-target transform hover:-translate-y-2 transition-transform duration-300">
+                            <img src="https://placehold.co/600x800/6B5B4B/FFFFFF?text=Grains+%26+Pulses" alt="Grains & Pulses" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-6">
+                                <h3 class="text-2xl font-bold text-white mb-2">Grains & Pulses</h3>
+                                <p class="text-gray-300 mb-4">Sourced from the world's finest fields for unmatched quality.</p>
+                                <a href="#products" data-page="products" class="nav-link text-[#D4AF37] font-semibold tracking-wider group-hover:underline">View More &rarr;</a>
+                            </div>
+                        </div>
+                        <!-- Division Card 2 -->
+                        <div class="group relative overflow-hidden rounded-lg shadow-xl scroll-target transform hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 150ms;">
+                            <img src="https://placehold.co/600x800/8E8E8E/FFFFFF?text=Processed+Foods" alt="Processed Foods" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-6">
+                                <h3 class="text-2xl font-bold text-white mb-2">Processed Foods</h3>
+                                <p class="text-gray-300 mb-4">Premium rice, flours, and long-shelf-life essentials.</p>
+                                <a href="#products" data-page="products" class="nav-link text-[#D4AF37] font-semibold tracking-wider group-hover:underline">View More &rarr;</a>
+                            </div>
+                        </div>
+                        <!-- Division Card 3 -->
+                        <div class="group relative overflow-hidden rounded-lg shadow-xl scroll-target transform hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 300ms;">
+                           <img src="https://placehold.co/600x800/BCA48A/FFFFFF?text=Dehydrated+Foods" alt="Dehydrated Foods" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-6">
+                                <h3 class="text-2xl font-bold text-white mb-2">Dehydrated Foods</h3>
+                                <p class="text-gray-300 mb-4">Concentrated flavor in onions, garlic, and more.</p>
+                                <a href="#products" data-page="products" class="nav-link text-[#D4AF37] font-semibold tracking-wider group-hover:underline">View More &rarr;</a>
+                            </div>
+                        </div>
+                        <!-- Division Card 4 -->
+                        <div class="group relative overflow-hidden rounded-lg shadow-xl scroll-target transform hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 450ms;">
+                           <img src="https://placehold.co/600x800/C18E60/FFFFFF?text=Spices+%26+Herbs" alt="Spices & Herbs" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110">
+                           <div class="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-6">
+                                <h3 class="text-2xl font-bold text-white mb-2">Spices & Herbs</h3>
+                                <p class="text-gray-300 mb-4">Aromatic and authentic spices from their native origins.</p>
+                                <a href="#products" data-page="products" class="nav-link text-[#D4AF37] font-semibold tracking-wider group-hover:underline">View More &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why RIYAN? Section -->
+            <div class="py-20 md:py-32 bg-[#0A192F] text-white">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4 scroll-target">The RIYAN Advantage</h2>
+                        <p class="text-lg text-gray-300 max-w-3xl mx-auto scroll-target">Our commitment to excellence is the foundation of every partnership.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 text-center">
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300">
+                            <div class="flex justify-center mb-4"><i data-lucide="award" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                            <h3 class="text-2xl font-bold mb-2">Uncompromising Quality</h3>
+                            <p class="text-gray-400">Rigorous quality checks at every stage, from sourcing to shipping, ensure product superiority.</p>
+                        </div>
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300" style="transition-delay: 150ms;">
+                           <div class="flex justify-center mb-4"><i data-lucide="globe" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                           <h3 class="text-2xl font-bold mb-2">Global Reach, Local Expertise</h3>
+                           <p class="text-gray-400">Our extensive network provides access to the best products, while our expertise ensures smooth international logistics.</p>
+                        </div>
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300" style="transition-delay: 300ms;">
+                           <div class="flex justify-center mb-4"><i data-lucide="shield-check" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                           <h3 class="text-2xl font-bold mb-2">Certified & Ethical</h3>
+                           <p class="text-gray-400">We adhere to the highest international standards, with full certifications and a commitment to ethical sourcing.</p>
+                        </div>
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300" style="transition-delay: 450ms;">
+                           <div class="flex justify-center mb-4"><i data-lucide="package-check" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                           <h3 class="text-2xl font-bold mb-2">Customized Solutions</h3>
+                           <p class="text-gray-400">From custom blends to private labeling and flexible packaging, we tailor our services to your needs.</p>
+                        </div>
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300" style="transition-delay: 600ms;">
+                           <div class="flex justify-center mb-4"><i data-lucide="clock" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                           <h3 class="text-2xl font-bold mb-2">On-Time Delivery</h3>
+                           <p class="text-gray-400">Our robust supply chain and logistics management guarantee timely delivery, every time.</p>
+                        </div>
+                        <div class="scroll-target p-6 rounded-lg hover:bg-white/5 transition-colors duration-300" style="transition-delay: 750ms;">
+                           <div class="flex justify-center mb-4"><i data-lucide="handshake" class="w-12 h-12 text-[#D4AF37]"></i></div>
+                           <h3 class="text-2xl font-bold mb-2">Transparent Partnerships</h3>
+                           <p class="text-gray-400">We believe in building long-term relationships based on open communication, trust, and mutual success.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="about" class="page-section py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-6xl font-bold text-[#0A192F]">Our Story of Excellence</h1>
+                    <p class="text-lg text-[#333D4F] mt-4 max-w-3xl mx-auto">Forged from a passion for quality and a vision for global trade, RIYAN is more than an exporter—we are a trusted partner in the global food supply chain.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="scroll-target">
+                        <img src="https://placehold.co/800x600/333D4F/F7F5F2?text=Our+Vision" alt="Company vision" class="rounded-lg shadow-xl w-full h-auto">
+                    </div>
+                    <div class="scroll-target">
+                        <h2 class="text-3xl md:text-4xl font-bold text-[#0A192F] mb-4">Vision & Mission</h2>
+                        <p class="text-[#333D4F] mb-4 leading-relaxed">Our vision is to be the world's most trusted name in the export of food products, recognized for our unwavering commitment to quality, integrity, and customer satisfaction.</p>
+                        <p class="text-[#333D4F] leading-relaxed">Our mission is to connect global markets with the finest agricultural products through a seamless, reliable, and ethical supply chain, fostering growth for our partners and nourishment for the world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products" class="page-section py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-6xl font-bold text-[#0A192F]">Our Premium Offerings</h1>
+                    <p class="text-lg text-[#333D4F] mt-4 max-w-3xl mx-auto">Explore our curated selection of high-quality products, each meeting rigorous standards of purity and excellence.</p>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div id="product-filters" class="flex flex-wrap justify-center gap-4 mb-12">
+                    <button class="product-filter-btn active bg-[#0A192F] text-white px-6 py-2 rounded-md font-semibold" data-filter="all">All Products</button>
+                    <button class="product-filter-btn bg-gray-200 text-[#333D4F] px-6 py-2 rounded-md font-semibold" data-filter="grains">Grains & Pulses</button>
+                    <button class="product-filter-btn bg-gray-200 text-[#333D4F] px-6 py-2 rounded-md font-semibold" data-filter="spices">Spices & Herbs</button>
+                    <button class="product-filter-btn bg-gray-200 text-[#333D4F] px-6 py-2 rounded-md font-semibold" data-filter="dehydrated">Dehydrated Foods</button>
+                    <button class="product-filter-btn bg-gray-200 text-[#333D4F] px-6 py-2 rounded-md font-semibold" data-filter="oilseeds">Oil Seeds</button>
+                    <button class="product-filter-btn bg-gray-200 text-[#333D4F] px-6 py-2 rounded-md font-semibold" data-filter="processed">Other Products</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <!-- Grains & Pulses -->
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/6B5B4B/FFFFFF?text=Basmati+Rice" alt="Basmati Rice" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Basmati Rice</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Premium long-grain aromatic rice, celebrated for its slender grains and distinct, delightful fragrance.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> White, Brown, Parboiled</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags, Custom</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1006</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/9C8A79/FFFFFF?text=Chickpeas" alt="Chickpeas" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Chickpeas</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">High-quality Kabuli chickpeas, prized for their large size, nutty flavor, and creamy texture.</p>
+                             <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Split</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags, Bulk</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0713</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/DDA0DD/000000?text=Lentils" alt="Lentils" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Lentils</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">A diverse range of lentils, including red, green, and yellow varieties, known for their high protein content.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Split</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0713</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/B5A642/FFFFFF?text=Millet" alt="Millet" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Millet</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Nutrient-rich ancient grains, including Pearl, Foxtail, and Finger millet, sourced for purity.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole Grain, Flour</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1008</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/C2B280/FFFFFF?text=Quinoa" alt="Quinoa" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Quinoa</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">A complete protein superfood, our quinoa is cleaned and processed to the highest standards.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> White, Red, Black, Tri-color</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Bags, Retail Packs</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1008</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="grains">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/8B4513/FFFFFF?text=Kidney+Beans" alt="Kidney Beans" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Kidney Beans</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Bold and flavorful red kidney beans, perfect for a variety of international cuisines.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Dried</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0713</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Spices -->
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/C18E60/FFFFFF?text=Turmeric" alt="Turmeric" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Turmeric</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Vibrant turmeric with high curcumin content, available in finger and powder forms for rich color and flavor.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Finger, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Jute/PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0910</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/A52A2A/FFFFFF?text=Red+Chilli" alt="Red Chilli" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Red Chilli</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">A range of red chillies sourced for optimal heat, color, and flavor profiles, offered whole and powdered.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Powder, Flakes</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Jute/PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0904</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/5E4933/FFFFFF?text=Cumin+Seeds" alt="Cumin Seeds" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Cumin Seeds</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Earthy and aromatic cumin seeds, essential for cuisines worldwide. Machine-cleaned for purity.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole Seeds, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0909</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/8A6642/FFFFFF?text=Coriander" alt="Coriander" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Coriander Seeds</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Mild, citrusy coriander seeds, a versatile spice used in both whole and ground form.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole Seeds, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0909</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/000000/FFFFFF?text=Black+Pepper" alt="Black Pepper" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Black Pepper</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">The 'king of spices', sourced for its pungent aroma and bold flavor. Available in various grades.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Ground</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0904</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/3B6E44/FFFFFF?text=Cardamom" alt="Cardamom" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Cardamom</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Aromatic green cardamom pods with a complex, sweet, and spicy flavor profile.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole Pods, Seeds</p>
+                                <p><span class="font-semibold">Packaging:</span> 5kg Poly Bags, Cartons</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0908</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/8B4513/FFFFFF?text=Cinnamon" alt="Cinnamon" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Cinnamon</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Warm and sweet cinnamon, offered in sticks (quills) and powder form for diverse applications.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Sticks, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Cartons</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0906</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="spices">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/918151/FFFFFF?text=Fenugreek" alt="Fenugreek" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Fenugreek</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Slightly bitter, maple-like seeds used in spice blends, pickles, and traditional dishes.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Seeds, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0910</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Dehydrated -->
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="dehydrated">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/BCA48A/FFFFFF?text=Dehydrated+Onion" alt="Dehydrated Onion" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Dehydrated Onion</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Convenient and flavorful dehydrated onion in flakes, minced, and powder forms for industrial use.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Flakes, Minced, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 14kg Paper Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0712</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="dehydrated">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/D2B48C/000000?text=Dehydrated+Garlic" alt="Dehydrated Garlic" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Dehydrated Garlic</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Pungent and aromatic dehydrated garlic, a perfect stable substitute for fresh cloves.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Cloves, Minced, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 20kg Cartons</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0712</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="dehydrated">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/228B22/FFFFFF?text=Dehydrated+Mint" alt="Dehydrated Mint" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Dehydrated Mint</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Dried mint leaves that retain their characteristic cool and refreshing aroma for various applications.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Leaves, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 10kg Cartons</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1211</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="dehydrated">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/FF6347/FFFFFF?text=Tomato+Powder" alt="Tomato Powder" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Tomato Powder</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">A concentrated source of tomato flavor, ideal for soups, sauces, and seasonings.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Paper Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0712</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Oil Seeds -->
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="oilseeds">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/D2B48C/000000?text=Sesame+Seeds" alt="Sesame Seeds" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Sesame Seeds</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">High-quality natural and hulled sesame seeds, known for their rich, nutty flavor and oil content.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Natural, Hulled</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1207</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="oilseeds">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/CD853F/FFFFFF?text=Peanuts" alt="Peanuts" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Peanuts</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Also known as groundnuts, we offer various types like Bold and Java for oil extraction and culinary use.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Whole, Blanched</p>
+                                <p><span class="font-semibold">Packaging:</span> 50kg Jute Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1202</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="oilseeds">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/FFDB58/000000?text=Mustard+Seeds" alt="Mustard Seeds" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Mustard Seeds</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Black, brown, and yellow mustard seeds, prized for their pungent flavor in cooking and condiments.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Seeds</p>
+                                <p><span class="font-semibold">Packaging:</span> 25/50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1207</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Other Products -->
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="processed">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/8E8E8E/FFFFFF?text=Wheat+Flour" alt="Wheat Flour" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Wheat Flour</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Finely milled all-purpose and whole wheat flour, suitable for a wide range of baking needs.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> All-Purpose, Whole Wheat</p>
+                                <p><span class="font-semibold">Packaging:</span> 50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1101</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="processed">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/F5DEB3/000000?text=Sugar" alt="Sugar" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Sugar</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">High-quality refined white and raw brown sugar sourced from leading producers.</p>
+                            <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Refined (S30), Raw</p>
+                                <p><span class="font-semibold">Packaging:</span> 50kg PP Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1701</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                     <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="processed">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/800000/FFFFFF?text=Tamarind" alt="Tamarind" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Tamarind</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">Sweet and tangy tamarind, supplied in whole pods, blocks, or as a concentrated paste.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Pods, Paste, Block</p>
+                                <p><span class="font-semibold">Packaging:</span> 1kg Blocks, Cartons</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 0813</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                    <div class="product-item group border border-gray-200 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col" data-category="processed">
+                        <div class="overflow-hidden"><img src="https://placehold.co/600x400/DEB887/000000?text=Psyllium+Husk" alt="Psyllium Husk" class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"></div>
+                         <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-bold text-[#0A192F] mb-2">Psyllium Husk</h3>
+                            <p class="text-[#333D4F] mb-4 text-sm leading-relaxed">A natural dietary fiber, processed and graded for pharmaceutical and food industry use.</p>
+                           <div class="text-sm text-gray-600 space-y-2 mb-4">
+                                <p><span class="font-semibold">Forms:</span> Husk, Powder</p>
+                                <p><span class="font-semibold">Packaging:</span> 25kg Paper Bags</p>
+                            </div>
+                            <p class="text-xs font-semibold text-gray-500 mt-auto pt-4 border-t border-gray-100">HSN Code: 1211</p>
+                             <a href="#contact" data-page="contact" class="nav-link text-center mt-4 bg-[#0A192F] text-white px-4 py-2 rounded-md font-semibold hover:bg-[#D4AF37] hover:text-[#0A192F] transition-colors duration-300">Enquire Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quality & Certifications Page -->
+        <section id="quality" class="page-section py-20 md:py-32 bg-[#0A192F] text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-6xl font-bold">Certified to Deliver Excellence.</h1>
+                    <p class="text-lg text-gray-300 mt-4 max-w-3xl mx-auto">Our quality is not just a promise; it's a documented, certified, and transparent process from farm to port.</p>
+                </div>
+                
+                <!-- Certifications Showcase -->
+                <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 place-items-center mb-20 scroll-target">
+                    <img src="https://placehold.co/150x150/FFFFFF/0A192F?text=ISO" alt="ISO Certified" class="h-24 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/150x150/FFFFFF/0A192F?text=HACCP" alt="HACCP Certified" class="h-24 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/150x150/FFFFFF/0A192F?text=FDA" alt="FDA Approved" class="h-24 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/150x150/FFFFFF/0A192F?text=Organic" alt="Organic Certified" class="h-24 filter grayscale hover:grayscale-0 transition duration-300">
+                    <img src="https://placehold.co/150x150/FFFFFF/0A192F?text=FSSAI" alt="FSSAI Certified" class="h-24 filter grayscale hover:grayscale-0 transition duration-300">
+                </div>
+
+                <!-- Quality Process -->
+                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="scroll-target">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Our Quality Assurance Journey</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i data-lucide="leaf" class="w-8 h-8 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-xl">Strategic Sourcing</h4>
+                                    <p class="text-gray-400">We partner with certified farms and suppliers who share our commitment to quality and ethical practices.</p>
+                                </div>
+                            </li>
+                             <li class="flex items-start">
+                                <i data-lucide="microscope" class="w-8 h-8 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-xl">In-house Processing & Testing</h4>
+                                    <p class="text-gray-400">Our state-of-the-art facilities ensure products are processed, cleaned, and tested to meet stringent purity standards.</p>
+                                </div>
+                            </li>
+                             <li class="flex items-start">
+                                <i data-lucide="package" class="w-8 h-8 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-xl">Secure & Hygienic Packaging</h4>
+                                    <p class="text-gray-400">We use premium, export-grade packaging to protect product integrity, freshness, and safety during transit.</p>
+                                </div>
+                            </li>
+                             <li class="flex items-start">
+                                <i data-lucide="file-check-2" class="w-8 h-8 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-xl">Final Pre-Shipment Inspection</h4>
+                                    <p class="text-gray-400">A final, thorough inspection is conducted by our quality control team to guarantee every shipment meets client specifications.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                     <div class="scroll-target">
+                        <img src="https://placehold.co/800x700/333D4F/FFFFFF?text=Quality+Control" alt="Quality Control Process" class="rounded-lg shadow-xl w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Export Process Page -->
+        <section id="process" class="page-section py-20 md:py-32">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-20">
+                    <h1 class="text-4xl md:text-6xl font-bold text-[#0A192F]">Your Seamless Export Journey</h1>
+                    <p class="text-lg text-[#333D4F] mt-4 max-w-3xl mx-auto">We've refined our process to be transparent, efficient, and reliable, ensuring a smooth experience from your first inquiry to final delivery.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 text-center">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center scroll-target">
+                        <div class="w-24 h-24 rounded-full bg-[#0A192F] text-[#D4AF37] flex items-center justify-center mb-4 transform group-hover:scale-110 transition-transform duration-300">
+                           <i data-lucide="message-square-quote" class="w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#0A192F]">01. Inquiry</h3>
+                        <p class="text-[#333D4F] mt-2">Submit your requirements and receive a detailed, competitive quote from our expert team.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center scroll-target" style="transition-delay: 150ms;">
+                        <div class="w-24 h-24 rounded-full bg-[#0A192F] text-[#D4AF37] flex items-center justify-center mb-4">
+                           <i data-lucide="flask-conical" class="w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#0A192F]">02. Sample Approval</h3>
+                        <p class="text-[#333D4F] mt-2">We provide product samples for your evaluation and approval to ensure perfect alignment.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center scroll-target" style="transition-delay: 300ms;">
+                        <div class="w-24 h-24 rounded-full bg-[#0A192F] text-[#D4AF37] flex items-center justify-center mb-4">
+                            <i data-lucide="file-text" class="w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#0A192F]">03. Documentation</h3>
+                        <p class="text-[#333D4F] mt-2">Our team handles all necessary documentation and compliance for a hassle-free process.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="flex flex-col items-center scroll-target" style="transition-delay: 450ms;">
+                        <div class="w-24 h-24 rounded-full bg-[#0A192F] text-[#D4AF37] flex items-center justify-center mb-4">
+                           <i data-lucide="ship" class="w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#0A192F]">04. Packaging & Shipping</h3>
+                        <p class="text-[#333D4F] mt-2">Your order is expertly packaged and dispatched through our trusted logistics network.</p>
+                    </div>
+                    <!-- Step 5 -->
+                     <div class="flex flex-col items-center scroll-target" style="transition-delay: 600ms;">
+                        <div class="w-24 h-24 rounded-full bg-[#0A192F] text-[#D4AF37] flex items-center justify-center mb-4">
+                           <i data-lucide="check-circle" class="w-12 h-12"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#0A192F]">05. Delivery & Feedback</h3>
+                        <p class="text-[#333D4F] mt-2">We track your shipment until delivery and value your feedback to continually improve our service.</p>
+                    </div>
+                </div>
+                 <div class="text-center mt-20">
+                    <a href="#contact" data-page="contact" class="nav-link inline-block bg-[#D4AF37] text-[#0A192F] px-8 py-4 rounded-md font-semibold text-lg hover:bg-opacity-90 transition-transform duration-300 hover:scale-105">Start Your Export Journey with RIYAN</a>
+                </div>
+             </div>
+        </section>
+
+        <!-- Contact Us Page -->
+        <section id="contact" class="page-section py-20 md:py-32">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-6xl font-bold text-[#0A192F]">Get in Touch</h1>
+                    <p class="text-lg text-[#333D4F] mt-4 max-w-3xl mx-auto">We're ready to discuss your needs. Contact us for quotes, samples, or any inquiries you may have.</p>
+                </div>
+                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white p-8 md:p-12 rounded-lg shadow-2xl">
+                    <!-- Form -->
+                    <div class="scroll-target">
+                        <h2 class="text-3xl font-bold text-[#0A192F] mb-6">Send Us an Inquiry</h2>
+                        <form action="#" method="POST">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                                <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent outline-none transition-shadow duration-300">
+                                <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent outline-none transition-shadow duration-300">
+                            </div>
+                            <div class="mb-6">
+                                <select class="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent outline-none bg-white transition-shadow duration-300">
+                                    <option>Select Inquiry Type</option>
+                                    <option>Grains & Pulses</option>
+                                    <option>Processed Foods</option>
+                                    <option>Dehydrated Foods</option>
+                                    <option>Spices & Herbs</option>
+                                    <option>Custom/Private Label</option>
+                                    <option>General Inquiry</option>
+                                </select>
+                            </div>
+                             <div class="mb-6">
+                                <textarea placeholder="Your Message" rows="6" class="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent outline-none transition-shadow duration-300"></textarea>
+                            </div>
+                             <div>
+                                <button type="submit" class="w-full bg-[#0A192F] text-white px-8 py-3 rounded-md font-semibold text-lg hover:bg-opacity-90 transition-transform duration-300 hover:scale-105">Submit Inquiry</button>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- Contact Info -->
+                    <div class="scroll-target">
+                        <h2 class="text-3xl font-bold text-[#0A192F] mb-6">Contact Details</h2>
+                        <div class="space-y-6 text-[#333D4F]">
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="w-6 h-6 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold">Headquarters</h4>
+                                    <p>123 Global Trade Center, Business Bay, Dubai, UAE</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="phone" class="w-6 h-6 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold">Phone</h4>
+                                    <p>+971 4 123 4567</p>
+                                </div>
+                            </div>
+                             <div class="flex items-start">
+                                <i data-lucide="mail" class="w-6 h-6 text-[#D4AF37] mr-4 mt-1 shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p>exports@riyanfoods.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-8 border-t border-gray-200">
+                             <h3 class="text-xl font-bold text-[#0A192F] mb-4">Quick Connect</h3>
+                            <div class="flex space-x-4">
+                               <a href="#" class="flex-1 text-center bg-[#25D366] text-white px-6 py-3 rounded-md font-semibold flex items-center justify-center space-x-2 hover:bg-opacity-90 transition-transform duration-300 hover:scale-105">
+                                   <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                   <span>WhatsApp</span>
+                               </a>
+                               <a href="#" class="flex-1 text-center bg-[#0088cc] text-white px-6 py-3 rounded-md font-semibold flex items-center justify-center space-x-2 hover:bg-opacity-90 transition-transform duration-300 hover:scale-105">
+                                   <i data-lucide="send" class="w-5 h-5"></i>
+                                   <span>Telegram</span>
+                               </a>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0A192F] text-gray-300">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">RIYAN<span class="text-[#D4AF37]">.</span></h3>
+                    <p class="text-gray-400">Global Excellence in Every Grain.</p>
+                </div>
+                 <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" data-page="about" class="nav-link text-gray-400 hover:text-[#D4AF37]">About Us</a></li>
+                        <li><a href="#products" data-page="products" class="nav-link text-gray-400 hover:text-[#D4AF37]">Products</a></li>
+                        <li><a href="#process" data-page="process" class="nav-link text-gray-400 hover:text-[#D4AF37]">Export Process</a></li>
+                        <li><a href="#contact" data-page="contact" class="nav-link text-gray-400 hover:text-[#D4AF37]">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Product Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#products" data-page="products" class="nav-link text-gray-400 hover:text-[#D4AF37]">Grains & Pulses</a></li>
+                        <li><a href="#products" data-page="products" class="nav-link text-gray-400 hover:text-[#D4AF37]">Spices & Herbs</a></li>
+                        <li><a href="#products" data-page="products" class="nav-link text-gray-400 hover:text-[#D4AF37]">Dehydrated Foods</a></li>
+                        <li><a href="#products" data-page="products" class="nav-link text-gray-400 hover:text-[#D4AF37]">Oil Seeds</a></li>
+                    </ul>
+                </div>
+                 <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-[#D4AF37]"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-[#D4AF37]"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 RIYAN FOODS AND SPICES LLP. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating CTA Bar -->
+    <div class="fixed bottom-6 right-6 flex items-center space-x-2 z-40">
+        <a href="#" id="back-to-top" class="bg-slate-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-xl hover:bg-slate-600 hover:scale-110 transition-all duration-300 opacity-0 pointer-events-none">
+            <i data-lucide="arrow-up" class="w-6 h-6"></i>
+        </a>
+        <a href="#" class="bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform duration-300">
+            <i data-lucide="message-circle" class="w-8 h-8"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Initialize Lucide Icons
+            lucide.createIcons();
+
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pageSections = document.querySelectorAll('.page-section');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            // --- Page Navigation Logic ---
+            const showPage = (pageId) => {
+                window.scrollTo(0, 0);
+                pageSections.forEach(section => section.classList.remove('active'));
+                const activePage = document.getElementById(pageId);
+                if (activePage) activePage.classList.add('active');
+
+                navLinks.forEach(link => {
+                    link.classList.toggle('nav-link-active', link.dataset.page === pageId);
+                });
+                mobileMenu.classList.add('hidden');
+            };
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    showPage(e.currentTarget.dataset.page);
+                });
+            });
+            
+            showPage('home');
+
+            // --- Mobile Menu Toggle ---
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // --- Product Filter Logic ---
+            const filterButtons = document.querySelectorAll('.product-filter-btn');
+            const productItems = document.querySelectorAll('.product-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove('active', 'bg-[#0A192F]', 'text-white');
+                        btn.classList.add('bg-gray-200', 'text-[#333D4F]');
+                    });
+                    button.classList.add('active', 'bg-[#0A192F]', 'text-white');
+                    button.classList.remove('bg-gray-200', 'text-[#333D4F]');
+
+                    const filter = button.dataset.filter;
+                    productItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'block' : 'none';
+                    });
+                });
+            });
+
+            // --- Scroll Animation Logic ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('visible');
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.scroll-target').forEach(target => observer.observe(target));
+            
+            // --- Header & Back to Top Button Logic ---
+            const header = document.getElementById('header');
+            const backToTopBtn = document.getElementById('back-to-top');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('shadow-lg');
+                    backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                } else {
+                    header.classList.remove('shadow-lg');
+                    backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+        });
+    </script>
+</body>
+
+</html>
+
